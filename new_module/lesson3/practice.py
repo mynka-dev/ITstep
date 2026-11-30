@@ -3,14 +3,14 @@
 
 # numbers = [1, 8, -5, 9]
 # print(numbers)
-# for i in range(len(numbers)):
-#     numbers[i] *= 3
+# for number in range(len(numbers)):
+#     numbers[number] *= 3
 # print(numbers)
 #
 #
-# for i in range(len(numbers)):
-#     if numbers[i] > 10:
-#         numbers[i] = 0
+# for number1 in range(len(numbers)):
+#     if numbers[number1] > 10:
+#         numbers[number1] = 0
 # print(numbers)
 
 
@@ -20,14 +20,14 @@
 # numbers = []
 # number = int(input("Введіть число: "))
 # while number != -1:
-#      numbers.append(number)
-#      number = int(input("Введіть число: "))
-#
-# print(f"Кількість - {numbers}\n"
-#      f"Сума - {sum(numbers)}\n"
-#      f"Мінімальне - {min(numbers)}\n"
-#      f"Максимальне - {max(numbers)}\n")
-#      f"Середне арифметичне - {sum(numbers) / len(numbers)}"
+#     number = int(input("Введіть число: "))
+#     if number != -1:
+#         numbers.append(number)
+#     if number == -1:
+#         print(f"Кількість - {numbers}\n"
+#               f"Сума - {sum(numbers)}\n"
+#               f"Мінімальне - {min(numbers)}\n"
+#               f"Максимальне - {max(numbers)}\n")
 
 
 # Task3
@@ -44,9 +44,11 @@
 #
 #     elif number > 0:
 #         positive.append(number)
+#         continue
 #
 #     else:
 #         negative.append(number)
+#         continue
 #
 # print("Додатні числа:", positive)
 # print("Від'ємні числа:", negative)
@@ -72,17 +74,14 @@
 # Task5
 
 
-# days = int(input("Введіть кількість днів: "))
-# temperatures = []
-# for i in range(days):
-#     temperature = float(input(f"Введіть температуру за {i + 1}-й день: "))
-#     temperatures.append(temperature)
-#
-# print("Температури:", temperatures)
-#
-# for i in range(1, days):
-#     difference = temperatures[i] - temperatures[i - 1]
-#     print(f"Різниця температур за {i + 1}-й день: {difference}")
+days = int(input("Введіть кількість днів: "))
+temperatures = []
+for i in range(days):
+    temperature = float(input(f"Введіть температуру за {i + 1}-й день: "))
+    temperatures.append(temperature)
 
+print("Температури:", temperatures)
 
-# Task6
+for i in range(1, days):
+    difference = temperatures[i] - temperatures[i - 1]
+    print(f"Різниця температур за {i + 1}-й день: {difference}")

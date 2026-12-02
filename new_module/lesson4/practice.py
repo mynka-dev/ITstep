@@ -3,8 +3,8 @@
 
 # colors = ["black", "yellow", "blue"]
 #
-# for i in colors:
-#     print(i)
+# for color in colors:
+#     print(color)
 #
 # print("\nКольори на літеру 'b':")
 #

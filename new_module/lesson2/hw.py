@@ -31,6 +31,4 @@ while True:
         break
     if text[0].lower() == text[-1].lower():
         words.append(text)
-    else:
-        continue
 print(words)

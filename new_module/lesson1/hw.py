@@ -6,7 +6,7 @@
 #
 # count = 0
 # for letter in text:
-#     if "a" or "e" or "u" or "i" or "o " in letter:
+#     if letter in "aeiou":
 #         count += 1
 #
 # print(f"Кількість голосних літер: {count}")
@@ -21,12 +21,12 @@
 # print(text)
 # text_split = text.split()
 # while True:
-#     words = input("Введіть слово: ")
-#     if words == "EXIT":
+#     word = input("Введіть слово: ")
+#     if word == "EXIT":
 #         break
-#     for word in range(len(text_split)):
-#         if text_split[word] == words:
-#             text_split[word] = text_split[word].upper()
+#     for i in range(len(text_split)):
+#         if text_split[i] == word:
+#             text_split[i] = text_split[i].upper()
 #
 #
 # print( "Результат: ", " ".join(text_split))

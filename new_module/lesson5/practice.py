@@ -71,20 +71,21 @@ while True:
         surname = input("Введіть прізвище: ")
         age = input("Введіть вік: ")
         speciality = input("Введіть спецільність: ")
-        grade = int(input("Введіть оцінки: "))
+        grade = int(input("Введіть оцінку: "))
 
         names.append(name)
         surnames.append(surname)
         ages.append(age)
         specialities.append(speciality)
         grades_list.append(grade)
+        grades_list.append([])
 
     elif choice == 2:
         for i in range(len(names)):
             print(
                 f"{names[i]}, {surnames[i]},вік: {ages[i]}, спеціальність: {specialities[i]}, оцінки: {grades_list[i]}"
             )
-
+        print()
     elif choice == 3:
         target = input("Введіть прізвище: ")
         for i in range(len(surnames)):
@@ -92,19 +93,30 @@ while True:
                 print(
                     f"{names[i]}, {surnames[i]},вік: {ages[i]}, спеціальність: {specialities[i]}, оцінки: {grades_list[i]}"
                 )
-
+            else:
+                print(f"Студента з прізвищем {target} не знайдено")
+                continue
+        print()
     elif choice == 4:
         target = input("Введіть прізвище: ")
         new_grade = input("Введіть нову оцінку: ")
         for i in range(len(surnames)):
             if surnames[i] == target:
                 grades_list[i].append(new_grade)
+            else:
+                print(f"Студента з прізвищем {target} не знайдено")
+                continue
+        print()
     elif choice == 5:
         target = input("Введіть прізвище: ")
         for i in range(len(surnames)):
             if surnames[i] == target:
                 avg = sum(grades_list[i] / len(grades_list))
                 print(f"Середній бал студента {names[i]} {surnames[i]} = {avg}")
+            else:
+                print(f"Студента з прізвищем {target} не знайдено")
+                continue
+        print()
     elif choice == 6:
         target = input("Введіть прізвище: ")
         for i in range(len(surnames) - 1, -1, -1):
@@ -114,3 +126,6 @@ while True:
                 ages.pop(i)
                 specialities.pop(i)
                 grades_list.pop(i)
+            else:
+                print(f"Студента з прізвищем {target} не знайдено")
+                continue

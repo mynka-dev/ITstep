@@ -18,7 +18,7 @@
 
 
 #
-# def square(side_length  , symbol, is_full):
+# def square(side_length, symbol, is_full):
 #     for row in range(side_length):
 #         if is_full or row == 0 or row == side_length - 1:
 #             print(side_length*symbol)

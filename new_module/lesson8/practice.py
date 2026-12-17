@@ -38,7 +38,7 @@
 
 # Task2
 
-# def coffee_ordering(name :str, size :str, sugar :int, type = "без молока", togo =False ):
+# def coffee_ordering(name :str, size :str, sugar :int, milk_type: str = "без молока", togo: bool = False ) -> None:
 #     print(f"{name.capitalize()}")
 #     print(f"\n{size}")
 #
@@ -53,8 +53,7 @@
 #     else:
 #         print("з собою ")
 #
-#     if type is not None:
-#         return type
+#     print(f"Молоко: {milk_type}")
 #
 #
 # coffee_ordering("Лате", "середній розмір ", 2, "вівсяне молоко", True)

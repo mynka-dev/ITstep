@@ -13,7 +13,7 @@ def count_vowels(text: str):
         if ch.lower() in vowels:
             total += 1
 
-    return f"голосних - {total}"
+    return total
 
 
 def is_palindrome(text: str):

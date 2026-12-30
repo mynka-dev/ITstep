@@ -3,7 +3,7 @@
 # «You are welcome, [студент]» За замовчуванням, має бути ваше ім’я
 
 #
-# def welcome_student(name :str = "Vlad"):
+# def welcome_student(name :str = "Vlad") -> str:
 #     return f"You are welcome,{name}"
 #
 # user_name = input("Введіть ваше ім'я або Enter для значення за замовчуванням: ").strip()
@@ -23,7 +23,7 @@
 # ● Якщо щось інше, виведіть інформацію про помилку
 # За замовчуванням add
 
-# def get_numbers(num1: float  , num2: float,function: str = "add"):
+# def get_numbers(num1: float, num2: float, function: str = "add"):
 #         if function == "add":
 #             return num1 + num2
 #         elif function == "diff":
@@ -31,7 +31,8 @@
 #         elif function == "mult":
 #             return  num1*num2
 #         else:
-#             return "Такої операції немає"
+#             print("Такої операції немає")
+#             return
 #
 #
 # num1 = float(input("Введіть перше число: "))
@@ -49,7 +50,7 @@
 # Task3
 
 
-def invitation(holiday, guests: list[str]) -> None:
+def invitation(holiday, guests: list[str] = None) -> None:
     if not guests:
         print("No guest")
         return
